@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "l2iP7Wyv4rQ=",
+  "success": true,
+  "projectFilePath": "Y:\\1c\\WindowsFormsApp2\\WindowsFormsApp2.Tests\\WindowsFormsApp2.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\strel\\.nuget\\packages\\mstest.testadapter\\3.1.1\\mstest.testadapter.3.1.1.nupkg.sha512",
+    "C:\\Users\\strel\\.nuget\\packages\\mstest.testframework\\3.1.1\\mstest.testframework.3.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
